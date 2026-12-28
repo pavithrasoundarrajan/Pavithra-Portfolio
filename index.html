@@ -185,33 +185,15 @@
             #cursor-dot, #cursor-ring { display: none; }
         }
 
-        /* Explicitly restore the original light portfolio theme */
-        :root {
-            color-scheme: light !important;
-            --background: #fbfaf8 !important;
-            --text: #262428 !important;
-            --muted: #726c77 !important;
-            --lavender: #e8e1f5 !important;
-            --pink: #f2dadf !important;
-            --peach: #f5e4d5 !important;
-            --green: #dbeadb !important;
-            --white: #ffffff !important;
-            --border: rgba(38, 36, 40, 0.08) !important;
+        /* Original light theme — restored without the temporary theme overrides. */
+        html {
+            color-scheme: light;
+            background: #fbfaf8;
         }
-        html, body {
-            color-scheme: light !important;
-            background: #fbfaf8 !important;
-            color: #262428 !important;
+        body {
+            background-color: #fbfaf8;
+            color: #262428;
         }
-        header, #mobile-menu {
-            background-color: #fbfaf8 !important;
-            color: #262428 !important;
-        }
-        body [class*="bg-[#fbfaf8]"] { background-color: #fbfaf8 !important; }
-        body [class*="bg-[#ffffff]"] { background-color: #ffffff !important; }
-        body [class*="text-[#262428]"] { color: #262428 !important; }
-        body [class*="text-[#726c77]"] { color: #726c77 !important; }
-        body [class*="border-[rgba(38,36,40"] { border-color: rgba(38,36,40,.08) !important; }
 
     </style>
 </head>
