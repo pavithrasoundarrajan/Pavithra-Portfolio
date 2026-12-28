@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pavithra Design Journey — UI/UX Designer</title>
+    <title>Pavithra — Digital Marketing & Creative Design</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome Icons -->
@@ -115,6 +115,12 @@
             opacity: 0;
             transform: translateY(12px);
         }
+        #mobile-menu[hidden] { display: none !important; }
+
+        @media (hover: none), (pointer: coarse) {
+            body { cursor: auto; }
+            #cursor-dot, #cursor-ring { display: none; }
+        }
     </style>
 </head>
 <body class="selection:bg-[#f2dadf] selection:text-[#262428] min-h-screen flex flex-col justify-between relative">
@@ -158,13 +164,13 @@
             </nav>
 
             <!-- Mobile Menu Toggle Button -->
-            <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2 text-[#262428] focus:outline-none hover-target">
+            <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false" onclick="toggleMobileMenu()" class="md:hidden p-2 text-[#262428] focus:outline-none hover-target">
                 <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
             </button>
         </div>
 
         <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-[#fbfaf8] border-b border-[rgba(38,36,40,0.08)] px-6 py-4 flex flex-col gap-3">
+        <div id="mobile-menu" hidden class="md:hidden bg-[#fbfaf8] border-b border-[rgba(38,36,40,0.08)] px-6 py-4 flex flex-col gap-3">
             <a href="#about" onclick="showMainLanding('about'); toggleMobileMenu()" class="text-base font-medium text-[#262428] py-2 border-b border-gray-100">About</a>
             <a href="#work" onclick="showMainLanding('work'); toggleMobileMenu()" class="text-base font-medium text-[#262428] py-2 border-b border-gray-100">Work</a>
             <a href="#contact" onclick="showMainLanding('contact'); toggleMobileMenu()" class="text-base font-medium text-[#262428] py-2 text-center rounded-full bg-[#f2dadf] mt-2">Let's Connect</a>
@@ -182,7 +188,7 @@
                 <div class="lg:col-span-7 space-y-6 text-left">
                     <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#dbeadb] border border-[rgba(38,36,40,0.08)] text-xs font-semibold text-[#262428]">
                         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
-                        Founding UI/UX Designer & Product Strategist
+                        Digital Marketing Executive · Creative & Website Design
                     </div>
                     
                     <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-[#262428] leading-[1.15]">
@@ -190,7 +196,7 @@
                     </h1>
 
                     <p class="text-lg text-[#726c77] font-normal leading-relaxed max-w-xl">
-                        Hi, I’m <strong>Pavithra</strong> — a UI/UX Designer dedicated to shaping human-centered interfaces, early-stage AI products, and seamless design systems.
+                        Hi, I’m <strong>Pavithra</strong> — a Digital Marketing Executive who enjoys creating engaging content, visual designs, and thoughtful website experiences. I bring a creative eye and a user-focused design background to every project.
                     </p>
 
                     <div class="pt-4 flex flex-wrap items-center gap-4">
@@ -247,7 +253,7 @@
                 <div class="text-center max-w-2xl mx-auto mb-12">
                     <span class="text-xs font-bold uppercase tracking-widest text-[#726c77] bg-[#e8e1f5] px-3.5 py-1 rounded-full">Background & Journey</span>
                     <h2 class="text-3xl md:text-4xl font-bold text-[#262428] mt-3">About Me & Experience</h2>
-                    <p class="text-[#726c77] mt-3 text-sm md:text-base">Bridging strategic user research, complex AI workflows, and elegant frontend implementation.</p>
+                    <p class="text-[#726c77] mt-3 text-sm md:text-base">Combining digital marketing, visual storytelling, and an ongoing interest in UI/UX and website design.</p>
                 </div>
 
                 <!-- Centered Bio Card -->
@@ -255,7 +261,7 @@
                     <div class="bg-[#fbfaf8] p-8 md:p-10 rounded-2xl border border-[rgba(38,36,40,0.08)] shadow-sm text-center space-y-4">
                         <h3 class="text-2xl font-bold text-[#262428]">Hello, I'm Pavithra</h3>
                         <p class="text-[#726c77] text-sm md:text-base leading-relaxed">
-                            Currently serving as <strong>Founding UI/UX Designer at The Saathy</strong>, where I lead product design for early-stage AI products. With a strong foundation in Computer Science and hands-on UX experience across web, mobile, and SaaS solutions, I transform complex business requirements into sleek, scalable, user-centered digital products.
+                            I’m currently a <strong>Digital Marketing Executive at careVITALS</strong>, where I create visual content and marketing materials for social media, support content planning, and help communicate product value clearly. I also have a background in UI/UX design and enjoy exploring website design, user-friendly layouts, and creative digital experiences. With a B.Sc. in Computer Science and hands-on experience with design projects, I enjoy bringing ideas to life through clear communication and thoughtful visuals.
                         </p>
 
                         <hr class="border-[rgba(38,36,40,0.06)] my-4">
@@ -295,10 +301,22 @@
                             </div>
 
                             <div class="space-y-6 relative border-l-2 border-[#e8e1f5] ml-4 pl-6">
+                                <!-- Current role: careVITALS -->
+                                <div class="relative">
+                                    <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#262428] border-2 border-[#ffffff]"></span>
+                                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#dbeadb] text-[#262428]">12/2026 - Present</span>
+                                    <h4 class="text-base font-bold text-[#262428] mt-1">Digital Marketing Executive</h4>
+                                    <p class="text-xs text-[#726c77] font-semibold">careVITALS</p>
+                                    <ul class="text-xs text-[#726c77] mt-2 space-y-1 list-disc list-inside leading-relaxed">
+                                        <li>Create social media graphics, posters, and campaign content for Facebook, Instagram, and LinkedIn.</li>
+                                        <li>Support content planning and brand communication across digital channels.</li>
+                                        <li>Develop clear, engaging visual content to communicate care technology features and benefits.</li>
+                                    </ul>
+                                </div>
                                 <!-- The Saathy -->
                                 <div class="relative">
                                     <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#262428] border-2 border-[#ffffff]"></span>
-                                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#e8e1f5] text-[#262428]">04/2026 - Present</span>
+                                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#e8e1f5] text-[#262428]">Previous experience</span>
                                     <h4 class="text-base font-bold text-[#262428] mt-1">Founding UI/UX Designer</h4>
                                     <p class="text-xs text-[#726c77] font-semibold">The Saathy • Remote AI Startup</p>
                                     <ul class="text-xs text-[#726c77] mt-2 space-y-1 list-disc list-inside leading-relaxed">
@@ -619,6 +637,38 @@
 
     <!-- Scripts (Cursor & Form Handler) -->
     <script>
+      function toggleMobileMenu(forceState) {
+          const menu = document.getElementById('mobile-menu');
+          const button = document.getElementById('mobile-menu-btn');
+          const icon = document.getElementById('menu-icon');
+          if (!menu || !button) return;
+          const shouldOpen = typeof forceState === 'boolean' ? forceState : menu.hidden;
+          menu.hidden = !shouldOpen;
+          button.setAttribute('aria-expanded', String(shouldOpen));
+          button.setAttribute('aria-label', shouldOpen ? 'Close navigation menu' : 'Open navigation menu');
+          if (icon) {
+              icon.classList.toggle('fa-bars', !shouldOpen);
+              icon.classList.toggle('fa-xmark', shouldOpen);
+          }
+      }
+
+      function showMainLanding(sectionId) {
+          const menu = document.getElementById('mobile-menu');
+          if (menu && !menu.hidden) toggleMobileMenu(false);
+          const target = sectionId ? document.getElementById(sectionId) : document.getElementById('hero');
+          if (target) {
+              target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              if (sectionId) history.replaceState(null, '', '#' + sectionId);
+          }
+      }
+
+      document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') toggleMobileMenu(false);
+      });
+      window.addEventListener('resize', () => {
+          if (window.innerWidth >= 768) toggleMobileMenu(false);
+      });
+
       // Set current year dynamically in footer
       document.getElementById('current-year').textContent = new Date().getFullYear();
 
