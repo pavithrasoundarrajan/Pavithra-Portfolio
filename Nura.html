@@ -320,8 +320,8 @@
 
         .feature-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-            gap: 32px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px;
             margin-bottom: 60px;
         }
 
@@ -563,6 +563,9 @@
         }
 
         @media (max-width: 1024px) {
+            .feature-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
             .figma-screens-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
