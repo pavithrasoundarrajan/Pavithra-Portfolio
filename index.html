@@ -184,70 +184,9 @@
             body { cursor: auto; }
             #cursor-dot, #cursor-ring { display: none; }
         }
-        /* --- Dark theme: charcoal plum with muted pastel accents --- */
-        :root {
-            color-scheme: dark;
-            --background: #15131c;
-            --text: #f4eff8;
-            --muted: #b9afc5;
-            --lavender: #302a40;
-            --pink: #3b2938;
-            --peach: #3b302d;
-            --green: #26382f;
-            --white: #211e2a;
-            --border: rgba(226, 215, 241, 0.12);
-        }
-        html { scroll-behavior: smooth; background: #15131c; }
-        body {
-            background:
-                radial-gradient(ellipse at 12% 8%, rgba(111, 82, 145, .18), transparent 34%),
-                radial-gradient(ellipse at 88% 35%, rgba(125, 70, 103, .12), transparent 30%),
-                #15131c !important;
-            color: #f4eff8 !important;
-        }
-        header {
-            background: rgba(21, 19, 28, .82) !important;
-            border-color: rgba(226, 215, 241, .10) !important;
-        }
-        [class*="bg-[#fbfaf8]"] { background-color: #191722 !important; }
-        [class*="bg-[#ffffff]"] { background-color: #211e2a !important; }
-        [class*="bg-[#e8e1f5]"] { background-color: #302a40 !important; }
-        [class*="bg-[#f2dadf]"] { background-color: #3b2938 !important; }
-        [class*="bg-[#f5e4d5]"] { background-color: #3b302d !important; }
-        [class*="bg-[#dbeadb]"] { background-color: #26382f !important; }
-        [class*="bg-[#262428]"] { background-color: #a99acb !important; }
-        [class*="bg-[#726c77]"] { background-color: #494153 !important; }
-        [class*="text-[#262428]"] { color: #f4eff8 !important; }
-        [class*="text-[#726c77]"] { color: #b9afc5 !important; }
-        [class*="border-[rgba(38,36,40"] { border-color: rgba(226, 215, 241, .12) !important; }
-        [class*="border-[#e8e1f5]"],
-        [class*="border-[#f2dadf]"],
-        [class*="border-[#ffffff]"] { border-color: rgba(226, 215, 241, .18) !important; }
-        [class*="from-[#e8e1f5]"] { --tw-gradient-from: #302a40 var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(48 42 64 / 0) var(--tw-gradient-to-position) !important; }
-        [class*="from-[#f2dadf]"] { --tw-gradient-from: #3b2938 var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(59 41 56 / 0) var(--tw-gradient-to-position) !important; }
-        [class*="from-[#f5e4d5]"] { --tw-gradient-from: #3b302d var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(59 48 45 / 0) var(--tw-gradient-to-position) !important; }
-        [class*="via-[#dbeadb]"] { --tw-gradient-via: #26382f var(--tw-gradient-via-position) !important; }
-        [class*="via-[#e8e1f5]"] { --tw-gradient-via: #302a40 var(--tw-gradient-via-position) !important; }
-        [class*="to-[#e8e1f5]"] { --tw-gradient-to: #302a40 var(--tw-gradient-to-position) !important; }
-        [class*="to-[#f5e4d5]"] { --tw-gradient-to: #3b302d var(--tw-gradient-to-position) !important; }
-        [class*="to-[#dbeadb]"] { --tw-gradient-to: #26382f var(--tw-gradient-to-position) !important; }
-        a { transition: color .25s ease, border-color .25s ease, background-color .25s ease; }
-        a:hover { color: #d7c7f2; }
-        .ambient-bubble { opacity: .34; filter: blur(2px); }
-        #cursor-dot { background-color: #e9ddff; }
-        #cursor-ring { border-color: rgba(215, 199, 242, .42); background: rgba(115, 91, 150, .12); }
-        #hero .hero-accent:hover { box-shadow: 0 14px 34px rgba(0,0,0,.28); }
-        #hero .hero-avatar { box-shadow: 0 18px 52px rgba(0,0,0,.32); }
-        #hero .hero-avatar:hover { box-shadow: 0 24px 64px rgba(0,0,0,.42); }
-        footer, section { color: #f4eff8; }
-        ::selection { background: #59476e; color: #fff; }
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-        }
-
     </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between relative">
+<body class="selection:bg-[#f2dadf] selection:text-[#262428] min-h-screen flex flex-col justify-between relative">
 
     <!-- AMBIENT FLOATING BUBBLES BACKGROUND (All Over Page) -->
     <div id="bubbles-container" class="fixed inset-0 overflow-hidden pointer-events-none z-0">
